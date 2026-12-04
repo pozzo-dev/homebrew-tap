@@ -2,9 +2,9 @@
 cask "pozzo-launcher" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.21.3"
-  sha256 arm:   "2d305f750936b9d3ce86a87cc980b6c7e2363b17db2cd02510955fad92cbd8ae",
-         intel: "796429bfea0b63f5af69c406e574e45ac0afbf49db9b30634f96c8dc9f1afd16"
+  version "0.22.0"
+  sha256 arm:   "8e15ce4e4457283db2a0e7aef60c555602c3c0594f0c007ef1b2d22d04cc2ce8",
+         intel: "f99f6ab400ec2ff959488e1f0a9f69d6aedc02b2111c7d89431d89e97cd27c43"
 
   url "https://github.com/pozzo-dev/Pozzo-Launcher/releases/download/v#{version}/PozzoLauncher-#{version}-macos-#{arch}.dmg"
   name "Pozzo Launcher"
